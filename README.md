@@ -1,3 +1,3 @@
 # Crossfire Producer Setup
 
-<sub>Looking for production setup? That can be found [here](https://github.com/Expdotdotdot/Crossfire-Observer-Information)</sub>
+<sub>Looking for observing setup? That can be found [here](https://github.com/Expdotdotdot/Crossfire-Observer-Information)</sub>
